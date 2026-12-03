@@ -12,6 +12,7 @@ module.exports = [
             "@stylistic/quotes": ["error", "double"],
             "@stylistic/linebreak-style": ["error", "unix"],
             "@stylistic/eol-last": ["error", "always"],
+            "curly": ["warn", "all"],
             "eqeqeq": ["error", "always"],
             "no-var": ["error"],
             "prefer-const": ["error"],
